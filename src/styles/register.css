@@ -1,0 +1,46 @@
+/* .register-page{
+  padding:20px;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+}
+
+.register-page h1{
+  font-size:30px;
+  line-height:40px;
+  margin-bottom:25px;
+}
+
+.register-btn{
+  margin-top:20px;
+} */
+
+.register-page{
+  padding:20px;
+  height:100%;
+  position:relative;
+}
+
+.register-page h1{
+  margin-bottom:30px;
+  font-size:30px;
+}
+
+.agency-section{
+  margin-top:10px;
+}
+
+.agency-section p{
+  margin-bottom:12px;
+}
+
+.agency-section label{
+  margin-right:20px;
+}
+
+.register-btn{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  width:calc(100% - 40px);
+}

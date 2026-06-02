@@ -1,0 +1,33 @@
+
+
+.account-header{
+  height:70px;
+  display:flex;
+  align-items:center;
+  padding-left:20px;
+  font-size:18px;
+  font-weight:600;
+  border-bottom:1px solid #eee;
+}
+
+.profile-section{
+  display:flex;
+  gap:15px;
+  padding:20px;
+}
+
+.profile-section img{
+  width:76px;
+  height:76px;
+  border-radius:50%;
+}
+
+.profile-section h3{
+  margin-bottom:5px;
+}
+
+.description{
+  padding:0 20px;
+  line-height:1.8;
+  color:#555;
+}
